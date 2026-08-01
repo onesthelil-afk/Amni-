@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Amni ❤️</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    overflow-x:hidden;
+    background:linear-gradient(180deg,#020024,#07124b,#000428);
+    color:#fff;
+}
+
+/* =======================
+   STARRY BACKGROUND
+======================= */
+
+.stars{
+    position:fixed;
+    inset:0;
+    z-index:-3;
+    background:
+        radial-gradient(white 1px,transparent 1px),
+        radial-gradient(white 2px,transparent 2px);
+    background-size:70px 70px,120px 120px;
+    animation:twinkle 5s infinite alternate;
+}
+
+@keyframes twinkle{
+    from{opacity:.45;}
+    to{opacity:1;}
+}
+
+/* =======================
+   FIREWORK CANVAS
+======================= */
+
+#fireworks{
+    position:fixed;
+    inset:0;
+    width:100%;
+    height:100%;
+    pointer-events:none;
+    z-index:-2;
+}
+
+/* =======================
+   HERO
+======================= */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+    padding:25px;
+}
+
+h1{
+    font-size:clamp(2.3rem,6vw,4rem);
+    text-shadow:
+        0 0 15px white,
+        0 0 35px hotpink;
+    animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+    from{
+        text-shadow:0 0 10px white;
+    }
+    to{
+        text-shadow:
+            0 0 20px white,
+            0 0 45px hotpink;
+    }
+}
+
+.subtitle{
+    margin-top:18px;
+    line-height:1.8;
+    font-size:clamp(1rem,3vw,1.4rem);
+}
+
+/* =======================
+   CAKE
+======================= */
+
+.scene{
+    margin:40px 0;
+}
+
+.cake{
+    width:220px;
+    height:240px;
+    position:relative;
+    animation:bounce 2.5s infinite ease-in-out;
+}
+
+@keyframes bounce{
+    50%{
+        transform:translateY(-12px);
+    }
+}
+
+.layer1,
+.layer2,
+.layer3{
+    position:absolute;
+    border:4px solid #fff;
+    border-radius:20px;
+}
+
+.layer1{
+    bottom:0;
+    width:220px;
+    height:75px;
+    background:#ff6b81;
+}
+
+.layer2{
+    bottom:65px;
+    left:20px;
+    width:180px;
+    height:65px;
+    background:#ffd166;
+}
+
+.layer3{
+    bottom:125px;
+    left:45px;
+    width:130px;
+    height:55px;
+    background:#fff;
+}
+
+.layer1::before,
+.layer2::before,
+.layer3::before{
+    content:"";
+    position:absolute;
+    width:100%;
+    height:15px;
+    background:white;
+    border-radius:20px;
+}
+
+.candle{
+    position:absolute;
+    left:104px;
+    bottom:180px;
+    width:12px;
+    height:42px;
+    background:#00c2ff;
+}
+
+.flame{
+    position:absolute;
+    top:-22px;
+    left:-4px;
+    width:20px;
+    height:28px;
+    border-radius:50%;
+    background:
+        radial-gradient(circle,
+        #fff8a6 20%,
+        orange 60%,
+        red 100%);
+    animation:flicker .18s infinite alternate;
+    box-shadow:
+        0 0 15px orange,
+        0 0 35px gold;
+}
+
+@keyframes flicker{
+    to{
+        transform:scale(.8);
+    }
+}
+
+/* =======================
+   CAT
+======================= */
+
+.cat{
+    width:140px;
+    border-radius:20px;
+    animation:catJump 2s infinite;
+    filter:drop-shadow(0 0 10px white);
+}
+
+@keyframes catJump{
+    50%{
+        transform:translateY(-15px);
+    }
+}
+
+/* =======================
+   SCROLL
+======================= */
+
+.scroll{
+    margin-top:30px;
+    font-size:18px;
+    animation:scroll 1.4s infinite;
+}
+
+@keyframes scroll{
+    50%{
+        transform:translateY(8px);
+    }
+}/* =======================
+   BALLOONS
+======================= */
+
+.balloon{
+    position:fixed;
+    bottom:-140px;
+    width:60px;
+    height:80px;
+    border-radius:50%;
+    animation:floatUp linear infinite;
+    z-index:-1;
+}
+
+.balloon::after{
+    content:"";
+    position:absolute;
+    width:2px;
+    height:90px;
+    background:white;
+    left:29px;
+    top:80px;
+}
+
+.balloon1{
+    left:8%;
+    background:#ff4d6d;
+    animation-duration:11s;
+}
+
+.balloon2{
+    left:28%;
+    background:#ffd60a;
+    animation-duration:13s;
+}
+
+.balloon3{
+    left:68%;
+    background:#4cc9f0;
+    animation-duration:12s;
+}
+
+.balloon4{
+    left:88%;
+    background:#06d6a0;
+    animation-duration:14s;
+}
+
+@keyframes floatUp{
+
+    from{
+        transform:translateY(120vh);
+    }
+
+    to{
+        transform:translateY(-150vh);
+    }
+
+}
+
+/* =======================
+   WISH CARD
+======================= */
+
+.wishes{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:30px;
+
+}
+
+.card{
+
+    background:white;
+
+    color:#444;
+
+    max-width:850px;
+
+    width:100%;
+
+    border-radius:25px;
+
+    padding:45px;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.45);
+
+    animation:fadeUp 1.2s ease;
+
+}
+
+.card h2{
+
+    color:#ff4d6d;
+
+    text-align:center;
+
+    margin-bottom:25px;
+
+}
+
+.card p{
+
+    text-align:center;
+
+    line-height:1.9;
+
+    font-size:20px;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+/* =======================
+   CONFETTI
+======================= */
+
+.confetti{
+
+    position:fixed;
+
+    width:10px;
+
+    height:16px;
+
+    top:-30px;
+
+    animation:fall linear infinite;
+
+}
+
+@keyframes fall{
+
+    from{
+
+        transform:
+            translateY(-10vh)
+            rotate(0deg);
+
+    }
+
+    to{
+
+        transform:
+            translateY(110vh)
+            rotate(720deg);
+
+    }
+
+}
+
+/* =======================
+   MOBILE
+======================= */
+
+@media (max-width:768px){
+
+.hero{
+
+    padding:20px;
+
+}
+
+.cake{
+
+    transform:scale(.82);
+
+}
+
+.cat{
+
+    width:110px;
+
+}
+
+.card{
+
+    padding:25px;
+
+}
+
+.card p{
+
+    font-size:17px;
+
+}
+
+.balloon{
+
+    width:45px;
+
+    height:60px;
+
+}
+
+.balloon::after{
+
+    height:65px;
+
+    left:22px;
+
+    top:60px;
+
+}
+
+}
+
+@media (max-width:480px){
+
+h1{
+
+    font-size:2rem;
+
+}
+
+.subtitle{
+
+    font-size:1rem;
+
+}
+
+.cake{
+
+    transform:scale(.7);
+
+}
+
+.cat{
+
+    width:90px;
+
+}
+
+.card{
+
+    padding:20px;
+
+}
+
+.card h2{
+
+    font-size:1.6rem;
+
+}
+
+.card p{
+
+    font-size:16px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<canvas id="fireworks"></canvas>
+
+<div class="balloon balloon1"></div>
+<div class="balloon balloon2"></div>
+<div class="balloon balloon3"></div>
+<div class="balloon balloon4"></div>
+
+<section class="hero">
+
+<h1>🎉 Happy Birthday 🎉</h1>
+
+<p class="subtitle">
+
+Dear <b>Amni ❤️</b>
+
+<br><br>
+
+From <b>Abel the Giraffe 🦒</b>
+
+</p>
+
+<div class="scene">
+
+<div class="cake">
+
+<div class="layer1"></div>
+
+<div class="layer2"></div>
+
+<div class="layer3"></div>
+
+<div class="candle">
+
+<div class="flame"></div>
+
+</div>
+
+</div>
+
+</div>
+
+<img
+class="cat"
+src="https://i.pinimg.com/736x/2b/85/2d/2b852dee4eceb095febf7d5bce21c045.jpg"
+alt="Cute Cat">
+
+<div class="scroll">
+
+⬇ Scroll Down ⬇
+
+</div>
+
+</section>
+
+<section class="wishes">
+
+<div class="card">
+
+<h2>💖 A Birthday Wish 💖</h2>
+
+<p>
+
+Happy Birthday, Amni! 🎂✨
+
+<br><br>
+
+May your special day be filled with endless happiness, laughter, and beautiful memories.
+
+<br><br>
+
+May every dream you chase become reality, and may every new year bring you more joy, success, and wonderful adventures.
+
+<br><br>
+
+Thank you for being such an amazing friend.
+
+Never stop smiling, because your smile brightens the people around you.
+
+<br><br>
+
+With lots of love,
+
+<br><br>
+
+<b>Abel the Giraffe 🦒</b>
+
+</p>
+
+</div>
+
+</section>
+
+<script>/* =========================
+   CONFETTI
+========================= */
+
+const colors = [
+    "#ff006e",
+    "#ffbe0b",
+    "#3a86ff",
+    "#8338ec",
+    "#06d6a0",
+    "#fb5607"
+];
+
+// Fewer particles for smoother mobile performance
+for(let i=0;i<80;i++){
+
+    const confetti=document.createElement("div");
+
+    confetti.className="confetti";
+
+    confetti.style.left=Math.random()*100+"vw";
+
+    confetti.style.background=
+        colors[Math.floor(Math.random()*colors.length)];
+
+    confetti.style.animationDuration=
+        (3+Math.random()*4)+"s";
+
+    confetti.style.animationDelay=
+        Math.random()*5+"s";
+
+    document.body.appendChild(confetti);
+
+}
+
+
+/* =========================
+   FIREWORKS
+========================= */
+
+const canvas=document.getElementById("fireworks");
+const ctx=canvas.getContext("2d");
+
+function resizeCanvas(){
+
+    canvas.width=window.innerWidth;
+    canvas.height=window.innerHeight;
+
+}
+
+resizeCanvas();
+window.addEventListener("resize",resizeCanvas);
+
+let particles=[];
+
+function createFirework(){
+
+    const x=Math.random()*canvas.width;
+    const y=Math.random()*(canvas.height*0.45);
+
+    for(let i=0;i<40;i++){
+
+        const angle=(Math.PI*2*i)/40;
+        const speed=2+Math.random()*4;
+
+        particles.push({
+
+            x,
+            y,
+
+            dx:Math.cos(angle)*speed,
+            dy:Math.sin(angle)*speed,
+
+            life:70,
+
+            color:`hsl(${Math.random()*360},100%,60%)`
+
+        });
+
+    }
+
+}
+
+function animate(){
+
+    ctx.fillStyle="rgba(0,0,20,.18)";
+    ctx.fillRect(0,0,canvas.width,canvas.height);
+
+    for(let i=particles.length-1;i>=0;i--){
+
+        const p=particles[i];
+
+        p.x+=p.dx;
+        p.y+=p.dy;
+
+        p.dy+=0.03;
+
+        p.life--;
+
+        ctx.beginPath();
+        ctx.arc(p.x,p.y,2.5,0,Math.PI*2);
+        ctx.fillStyle=p.color;
+        ctx.fill();
+
+        if(p.life<=0){
+
+            particles.splice(i,1);
+
+        }
+
+    }
+
+    requestAnimationFrame(animate);
+
+}
+
+setInterval(createFirework,1500);
+
+animate();
+
+</script>
+
+</body>
+</html>
